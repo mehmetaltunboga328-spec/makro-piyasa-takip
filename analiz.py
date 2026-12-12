@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 import numpy as np
 import pandas as pd
 import yfinance as yf
@@ -53,7 +53,7 @@ def piyasa_analizi_yap():
     df = pd.DataFrame(sonuclar)
     df.to_csv("piyasa_raporu.csv", index=False, encoding="utf-8-sig")
 
-    guncelleme = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+    guncelleme = datetime.now(timezone(timedelta(hours=3))).strftime("%d.%m.%Y %H:%M TSİ")
     tablo_md = df.to_markdown(index=False)
 
     # 1. GitHub README.md guncellemesi
