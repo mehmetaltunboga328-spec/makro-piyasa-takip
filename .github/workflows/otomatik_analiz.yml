@@ -1,0 +1,36 @@
+name: Gunluk Piyasa Analizi Botu
+
+on:
+  schedule:
+    # Hafta ici her gun TSI 21:00 (UTC 18:00) otomatik calisir
+    - cron: '0 18 * * 1-5'
+  workflow_dispatch: # GitHub arayuzunden tek tusla manuel calistirmayi saglar
+
+permissions:
+  contents: write
+
+jobs:
+  analiz-calistir:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kutuphaneleri yukle
+        run: pip install -r requirements.txt
+
+      - name: Analiz scriptini calistir
+        run: python analiz.py
+
+      - name: Raporu GitHub'a otomatik kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add piyasa_raporu.csv README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Otomatik piyasa raporu guncellendi" && git push)
+          
