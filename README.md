@@ -5,7 +5,7 @@
 Bu proje; **Python (`pandas`, `numpy`, `yfinance`)** ve **GitHub Actions** kullanılarak oluşturulmuş tam otomatik bir finansal veri analizi ve raporlama sistemidir.
 
 ### 📊 Güncel Piyasa Özeti
-*Son otomatik güncelleme: **2026-12-12 09:46 UTC***
+*Son otomatik güncelleme: **2026-12-12 10:05 UTC***
 
 | Varlık              | Sembol   |   Son Fiyat |   1 Yıllık Getiri (%) |   Yıllık Volatilite (%) |   20G Ort. |   50G Ort. | Teknik Görünüm   |
 |:--------------------|:---------|------------:|----------------------:|------------------------:|-----------:|-----------:|:-----------------|

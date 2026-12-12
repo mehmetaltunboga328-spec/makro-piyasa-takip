@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makroekonomi & Piyasa Takip Panosu | Mehmet Altunboğa</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #10b981;
+      --red: #ef4444;
+      --yellow: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 2rem 1rem; line-height: 1.6; }
+    .container { max-width: 1050px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+    .back-link { color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    .update-badge { background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.3); color: var(--accent); padding: 0.35rem 0.85rem; border-radius: 999px; font-size: 0.8rem; }
+    h1 { font-size: 1.9rem; margin-bottom: 0.4rem; }
+    .subtitle { color: var(--muted); margin-bottom: 2rem; font-size: 0.98rem; }
+    .table-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow-x: auto; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th { background: #0f172a; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 1rem; border-bottom: 1px solid var(--border); }
+    td { padding: 1rem; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(255,255,255,0.02); }
+    .ticker { font-size: 0.78rem; color: var(--muted); }
+    .num { font-variant-numeric: tabular-nums; font-weight: 500; }
+    .pos { color: var(--accent); font-weight: 700; }
+    .neg { color: var(--red); font-weight: 700; }
+    .status { padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; display: inline-block; }
+    .bull { background: rgba(16, 185, 129, 0.15); color: var(--accent); }
+    .bear { background: rgba(239, 68, 68, 0.15); color: var(--red); }
+    .neutral { background: rgba(245, 158, 11, 0.15); color: var(--yellow); }
+    .footer { margin-top: 2rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; color: var(--muted); font-size: 0.85rem; }
+    .footer a { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="https://mehmetaltunboga328-spec.github.io/" class="back-link">← Mehmet Altunboğa Portfolyo</a>
+      <span class="update-badge">● Son Otomatik Güncelleme: 2026-12-12 10:05 UTC</span>
+    </div>
+    <h1>📈 Otomatik Makroekonomi & Piyasa Takip Panosu</h1>
+    <p class="subtitle">Python (pandas, numpy, yfinance) ve GitHub Actions tarafından hafta içi her gün otomatik hesaplanan piyasa özeti.</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr>
+            <th>Varlık</th>
+            <th>Son Fiyat</th>
+            <th>1 Yıllık Getiri</th>
+            <th>Yıllık Volatilite</th>
+            <th>20G Ort.</th>
+            <th>50G Ort.</th>
+            <th>Teknik Görünüm</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr>
+          <td><strong>S&P 500 Endeksi</strong><br><span class="ticker">^GSPC</span></td>
+          <td class="num">7,066.17</td>
+          <td class="num pos">+%3.5</td>
+          <td class="num">%15.4</td>
+          <td class="num">7,267.54</td>
+          <td class="num">7,509.68</td>
+          <td><span class="status bear">Düşüş (Ayı)</span></td>
+        </tr>
+        
+        <tr>
+          <td><strong>Nvidia (NVDA)</strong><br><span class="ticker">NVDA</span></td>
+          <td class="num">127.53</td>
+          <td class="num neg">%-26.85</td>
+          <td class="num">%53.53</td>
+          <td class="num">145.56</td>
+          <td class="num">184.58</td>
+          <td><span class="status bear">Düşüş (Ayı)</span></td>
+        </tr>
+        
+        <tr>
+          <td><strong>Microsoft (MSFT)</strong><br><span class="ticker">MSFT</span></td>
+          <td class="num">439.91</td>
+          <td class="num neg">%-7.31</td>
+          <td class="num">%34.84</td>
+          <td class="num">481.89</td>
+          <td class="num">510.34</td>
+          <td><span class="status bear">Düşüş (Ayı)</span></td>
+        </tr>
+        
+        <tr>
+          <td><strong>Tesla (TSLA)</strong><br><span class="ticker">TSLA</span></td>
+          <td class="num">349.17</td>
+          <td class="num neg">%-23.92</td>
+          <td class="num">%48.58</td>
+          <td class="num">384.07</td>
+          <td class="num">382.03</td>
+          <td><span class="status neutral">Yatay / Karışık</span></td>
+        </tr>
+        
+        <tr>
+          <td><strong>Dolar / TL (USDTRY)</strong><br><span class="ticker">TRY=X</span></td>
+          <td class="num">51.18</td>
+          <td class="num pos">+%20.12</td>
+          <td class="num">%1.54</td>
+          <td class="num">50.76</td>
+          <td class="num">50.13</td>
+          <td><span class="status bull">Yükseliş (Boğa)</span></td>
+        </tr>
+        
+        </tbody>
+      </table>
+    </div>
+    <div class="footer">
+      <span>Veri Kaynağı: Yahoo Finance API • Otomasyon: GitHub Actions</span>
+      <span><a href="https://github.com/mehmetaltunboga328-spec/makro-piyasa-takip" target="_blank">GitHub Kaynak Kodu & CSV İndir →</a></span>
+    </div>
+  </div>
+</body>
+</html>
