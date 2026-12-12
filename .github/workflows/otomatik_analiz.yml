@@ -2,8 +2,8 @@ name: Gunluk Piyasa Analizi Botu
 
 on:
   schedule:
-    # Hafta ici her gun TSI 21:00 (UTC 18:00) otomatik calisir
-    - cron: '0 18 * * 1-5'
+    # Hafta ici TSI 17:30 - 00:30 arasi her saat basi otomatik calisir
+    - cron: '30 14-21 * * 1-5'
   workflow_dispatch: # GitHub arayuzunden tek tusla manuel calistirmayi saglar
 
 permissions:
