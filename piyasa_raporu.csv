@@ -1,6 +1,6 @@
 ﻿Varlık,Sembol,Son Fiyat,1 Yıllık Getiri (%),Yıllık Volatilite (%),20G Ort.,50G Ort.,Teknik Görünüm
-S&P 500 Endeksi,^GSPC,7292.55,7.64,15.82,7193.69,7438.85,Yatay / Karışık
-Nvidia (NVDA),NVDA,138.75,-20.01,54.85,139.18,173.87,Düşüş (Ayı)
-Microsoft (MSFT),MSFT,450.63,-6.12,35.18,462.48,501.21,Düşüş (Ayı)
-Tesla (TSLA),TSLA,388.7,-19.58,48.32,381.51,381.51,Yatay / Karışık
+S&P 500 Endeksi,^GSPC,7304.27,7.82,15.84,7194.28,7439.08,Yatay / Karışık
+Nvidia (NVDA),NVDA,140.12,-19.22,54.88,139.25,173.89,Yatay / Karışık
+Microsoft (MSFT),MSFT,453.38,-5.55,35.23,462.62,501.26,Düşüş (Ayı)
+Tesla (TSLA),TSLA,388.9,-19.54,48.33,381.52,381.52,Yükseliş (Boğa)
 Dolar / TL (USDTRY),TRY=X,51.41,20.32,1.57,50.96,50.33,Yükseliş (Boğa)
