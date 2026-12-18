@@ -5,12 +5,12 @@
 Bu proje; **Python (`pandas`, `numpy`, `yfinance`)** ve **GitHub Actions** kullanılarak oluşturulmuş tam otomatik bir finansal veri analizi ve raporlama sistemidir.
 
 ### 📊 Güncel Piyasa Özeti
-*Son otomatik güncelleme: **18.12.2026 20:58 TSİ***
+*Son otomatik güncelleme: **18.12.2026 22:17 TSİ***
 
 | Varlık              | Sembol   |   Son Fiyat |   1 Yıllık Getiri (%) |   Yıllık Volatilite (%) |   20G Ort. |   50G Ort. | Teknik Görünüm   |
 |:--------------------|:---------|------------:|----------------------:|------------------------:|-----------:|-----------:|:-----------------|
-| S&P 500 Endeksi     | ^GSPC    |     7286.93 |                  7.56 |                   15.82 |    7193.41 |    7438.73 | Yatay / Karışık  |
-| Nvidia (NVDA)       | NVDA     |      138.83 |                -19.96 |                   54.86 |     139.19 |     173.87 | Düşüş (Ayı)      |
-| Microsoft (MSFT)    | MSFT     |      448.25 |                 -6.61 |                   35.14 |     462.37 |     501.16 | Düşüş (Ayı)      |
-| Tesla (TSLA)        | TSLA     |      390.2  |                -19.28 |                   48.35 |     381.59 |     381.54 | Yükseliş (Boğa)  |
+| S&P 500 Endeksi     | ^GSPC    |     7292.55 |                  7.64 |                   15.82 |    7193.69 |    7438.85 | Yatay / Karışık  |
+| Nvidia (NVDA)       | NVDA     |      138.75 |                -20.01 |                   54.85 |     139.18 |     173.87 | Düşüş (Ayı)      |
+| Microsoft (MSFT)    | MSFT     |      450.63 |                 -6.12 |                   35.18 |     462.48 |     501.21 | Düşüş (Ayı)      |
+| Tesla (TSLA)        | TSLA     |      388.7  |                -19.58 |                   48.32 |     381.51 |     381.51 | Yatay / Karışık  |
 | Dolar / TL (USDTRY) | TRY=X    |       51.41 |                 20.32 |                    1.57 |      50.96 |      50.33 | Yükseliş (Boğa)  |
