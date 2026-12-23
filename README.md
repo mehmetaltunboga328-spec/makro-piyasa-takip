@@ -5,12 +5,12 @@
 Bu proje; **Python (`pandas`, `numpy`, `yfinance`)** ve **GitHub Actions** kullanılarak oluşturulmuş tam otomatik bir finansal veri analizi ve raporlama sistemidir.
 
 ### 📊 Güncel Piyasa Özeti
-*Son otomatik güncelleme: **23.12.2026 19:16 TSİ***
+*Son otomatik güncelleme: **23.12.2026 20:17 TSİ***
 
 | Varlık              | Sembol   |   Son Fiyat |   1 Yıllık Getiri (%) |   Yıllık Volatilite (%) |   20G Ort. |   50G Ort. | Teknik Görünüm   |
 |:--------------------|:---------|------------:|----------------------:|------------------------:|-----------:|-----------:|:-----------------|
-| S&P 500 Endeksi     | ^GSPC    |     7321.1  |                  5.95 |                   15.84 |    7220.27 |    7420.05 | Yatay / Karışık  |
-| Nvidia (NVDA)       | NVDA     |      135.83 |                -27.93 |                   54.91 |     138.67 |     170.36 | Düşüş (Ayı)      |
-| Microsoft (MSFT)    | MSFT     |      456.12 |                 -5.54 |                   35.3  |     459.45 |     498.05 | Düşüş (Ayı)      |
-| Tesla (TSLA)        | TSLA     |      390.87 |                -19.5  |                   48.49 |     384.3  |     382.04 | Yükseliş (Boğa)  |
-| Dolar / TL (USDTRY) | TRY=X    |       51.48 |                 20.23 |                    1.59 |      51.08 |      50.46 | Yükseliş (Boğa)  |
+| S&P 500 Endeksi     | ^GSPC    |     7335.07 |                  6.15 |                   15.84 |    7220.97 |    7420.33 | Yatay / Karışık  |
+| Nvidia (NVDA)       | NVDA     |      135.93 |                -27.87 |                   54.9  |     138.67 |     170.37 | Düşüş (Ayı)      |
+| Microsoft (MSFT)    | MSFT     |      457.62 |                 -5.22 |                   35.3  |     459.53 |     498.08 | Düşüş (Ayı)      |
+| Tesla (TSLA)        | TSLA     |      391.4  |                -19.39 |                   48.49 |     384.32 |     382.05 | Yükseliş (Boğa)  |
+| Dolar / TL (USDTRY) | TRY=X    |       51.48 |                 20.24 |                    1.59 |      51.08 |      50.46 | Yükseliş (Boğa)  |
