@@ -5,7 +5,7 @@
 Bu proje; **Python (`pandas`, `numpy`, `yfinance`)** ve **GitHub Actions** kullanılarak oluşturulmuş tam otomatik bir finansal veri analizi ve raporlama sistemidir.
 
 ### 📊 Güncel Piyasa Özeti
-*Son otomatik güncelleme: **01.01.2027 01:03 TSİ***
+*Son otomatik güncelleme: **01.01.2027 18:16 TSİ***
 
 | Varlık              | Sembol   |   Son Fiyat |   1 Yıllık Getiri (%) |   Yıllık Volatilite (%) |   20G Ort. |   50G Ort. | Teknik Görünüm   |
 |:--------------------|:---------|------------:|----------------------:|------------------------:|-----------:|-----------:|:-----------------|
@@ -13,4 +13,4 @@ Bu proje; **Python (`pandas`, `numpy`, `yfinance`)** ve **GitHub Actions** kulla
 | Nvidia (NVDA)       | NVDA     |      134.85 |                -28.31 |                   55.18 |     134.68 |     160.82 | Yatay / Karışık  |
 | Microsoft (MSFT)    | MSFT     |      457.31 |                 -2.5  |                   35.27 |     452.28 |     489.45 | Yatay / Karışık  |
 | Tesla (TSLA)        | TSLA     |      389.99 |                -10.98 |                   48.3  |     379.74 |     384.74 | Yatay / Karışık  |
-| Dolar / TL (USDTRY) | TRY=X    |       51.83 |                 20.67 |                    1.61 |      51.3  |      50.68 | Yükseliş (Boğa)  |
+| Dolar / TL (USDTRY) | TRY=X    |       51.84 |                 20.57 |                    1.61 |      51.35 |      50.72 | Yükseliş (Boğa)  |
